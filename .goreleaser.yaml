@@ -3,7 +3,6 @@ version: 2
 builds:
   - env:
       - CGO_ENABLED=0
-    main: ./cmd/cli
     goos:
       - linux
       - darwin
