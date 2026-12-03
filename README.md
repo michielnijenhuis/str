@@ -6,12 +6,6 @@ String helpers for the terminal
 
 Download a pre-built binary from the [Releases](https://github.com/michielnijenhuis/str/releases) page—no Go installation required.
 
-### Homebrew
-
-```bash
-$ brew install michielnijenhuis/tap/str
-```
-
 ### Install script
 
 ```bash
