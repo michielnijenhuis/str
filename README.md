@@ -5,7 +5,7 @@ String helpers for the terminal
 ## Installation
 
 Download a pre-built binary from the [Releases](https://github.com/michielnijenhuis/str/releases) page—no Go installation required.
-
+go 
 ### Install script
 
 ```bash
