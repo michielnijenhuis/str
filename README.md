@@ -14,7 +14,7 @@ $ brew install michielnijenhuis/tap/str
 
 ### Install script
 
-
+```bash
 $ curl -fsSL https://raw.githubusercontent.com/michielnijenhuis/str/main/bin/install.sh | sh
 ```
 
