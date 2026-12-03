@@ -28,4 +28,6 @@ URL="https://github.com/${REPO}/releases/download/v${TAG}/${ARCHIVE}"
 
 curl -fsSL "$URL" -o "$TMP_DIR/$ARCHIVE"
 tar -xzf "$TMP_DIR/$ARCHIVE" -C "$TMP_DIR"
+echo "Installing $BIN $TAG to /usr/local/bin/$BIN"
 sudo install -m 0755 "$TMP_DIR/$BIN" "/usr/local/bin/$BIN"
+echo "Done."
