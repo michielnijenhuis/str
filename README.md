@@ -5,7 +5,7 @@ String helpers for the terminal
 ## Installation
 
 Download a pre-built binary from the [Releases](https://github.com/michielnijenhuis/str/releases) page—no Go installation required.
-go 
+
 ### Install script
 
 ```bash
@@ -17,7 +17,7 @@ $ curl -fsSL https://raw.githubusercontent.com/michielnijenhuis/str/main/bin/ins
 Replace `<VERSION>`, `<OS>` (`linux` or `darwin`), and `<ARCH>` (`amd64` or `arm64`) with your target release and machine architecture:
 
 ```bash
-VERSION="v1.7.0"
+VERSION="v1.0.0"
 OS="darwin"
 ARCH="arm64"
 
