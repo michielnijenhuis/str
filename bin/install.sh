@@ -17,7 +17,7 @@ case "$ARCH" in
   *) echo "Unsupported arch: $ARCH" >&2; exit 1 ;;
 esac
 
-TAG="${VERSION:-$(curl -fsSL "https://api.github.com/repos/${REPO}/releases/latest" | sed -n 's/.*"tag_name": *"v\?\([^"]*\)".*/\1/p' | head -n1)}"
+TAG="${VERSION:-$(curl -fsSL "https://api.github.com/repos/${REPO}/releases/latest" | sed -n 's/.*"tag_name": *"v*\([^"]*\)".*/\1/p' | head -n1)}"
 [ -n "$TAG" ] || { echo "Failed to resolve release tag" >&2; exit 1; }
 
 TMP_DIR="$(mktemp -d)"
