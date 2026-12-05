@@ -88,7 +88,7 @@ var PasswordCmd = &cli.Command{
 		rand.Shuffle(len(passwordChars), func(i, j int) { passwordChars[i], passwordChars[j] = passwordChars[j], passwordChars[i] })
 		password = strings.Join(passwordChars, "")
 
-		ctx.IO.Write(password)
+		ctx.IO.Writeln(password)
 
 		return nil
 	},

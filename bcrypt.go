@@ -33,6 +33,6 @@ var BcryptCmd = &cli.Command{
 			return
 		}
 
-		ctx.IO.Write(string(hash))
+		ctx.IO.Writeln(string(hash))
 	},
 }

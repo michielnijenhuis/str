@@ -22,6 +22,6 @@ var ReverseCmd = &cli.Command{
 			chars = append(chars, input[i])
 		}
 
-		ctx.IO.Write(string(chars))
+		ctx.IO.Writeln(string(chars))
 	},
 }

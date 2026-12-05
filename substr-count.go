@@ -39,6 +39,6 @@ var SubstrCountCmd = &cli.Command{
 			count = strings.Count(input[offset:], substring)
 		}
 
-		ctx.IO.Writef("%d", count)
+		ctx.IO.Writef("%d\n", count)
 	},
 }

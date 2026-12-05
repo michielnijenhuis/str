@@ -54,13 +54,13 @@ var ReplaceCmd = &cli.Command{
 			}
 
 			result := searchRegex.ReplaceAllString(input, replaceValue)
-			ctx.IO.Write(result)
+			ctx.IO.Writeln(result)
 		} else {
 			count := ctx.IO.Int("count")
 			result := input
 			result = strings.Replace(input, searchValue, replaceValue, count)
 
-			ctx.IO.Write(result)
+			ctx.IO.Writeln(result)
 		}
 
 		return nil

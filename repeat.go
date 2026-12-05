@@ -1,6 +1,8 @@
 package main
 
 import (
+	"strings"
+
 	"github.com/michielnijenhuis/cli"
 )
 
@@ -25,8 +27,11 @@ var RepeatCmd = &cli.Command{
 		input := ctx.IO.String("input")
 		count := ctx.IO.Int("count")
 
+		var out strings.Builder
 		for i := 0; i < count; i++ {
-			ctx.IO.Write(input)
+			out.WriteString(input)
 		}
+
+		ctx.IO.Writeln(out.String())
 	},
 }

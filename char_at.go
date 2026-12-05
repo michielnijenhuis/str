@@ -27,10 +27,10 @@ var CharAtCmd = &cli.Command{
 		index := ctx.IO.Int("index")
 
 		if index < 0 || index >= len(input) {
-			ctx.IO.Write("")
+			ctx.IO.Writeln("")
 			return
 		}
 
-		ctx.IO.Write(string(input[index]))
+		ctx.IO.Writeln(string(input[index]))
 	},
 }

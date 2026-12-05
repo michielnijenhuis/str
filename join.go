@@ -28,6 +28,6 @@ var JoinCmd = &cli.Command{
 		input := ctx.IO.Array("input")
 		glue := ctx.IO.String("glue")
 
-		ctx.IO.Write(strings.Join(input, glue))
+		ctx.IO.Writeln(strings.Join(input, glue))
 	},
 }

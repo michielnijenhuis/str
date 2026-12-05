@@ -26,6 +26,6 @@ var NumbersCmd = &cli.Command{
 			}
 		}
 
-		ctx.IO.Write(sb.String())
+		ctx.IO.Writeln(sb.String())
 	},
 }

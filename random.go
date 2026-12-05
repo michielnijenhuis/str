@@ -36,6 +36,6 @@ var RandomCmd = &cli.Command{
 		str = strings.ReplaceAll(str, "+", "")
 		str = strings.ReplaceAll(str, "=", "")
 
-		ctx.IO.Write(str)
+		ctx.IO.Writeln(str)
 	},
 }

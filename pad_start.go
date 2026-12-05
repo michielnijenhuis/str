@@ -39,12 +39,12 @@ var PadStartCmd = &cli.Command{
 		currentLength := len(input)
 
 		if currentLength >= length {
-			ctx.IO.Write(input)
+			ctx.IO.Writeln(input)
 			return
 		}
 
 		padLength := length - currentLength
 		pad := strings.Repeat(fill, padLength)
-		ctx.IO.Write(pad + input)
+		ctx.IO.Writeln(pad + input)
 	},
 }

@@ -19,6 +19,6 @@ var LowerCmd = &cli.Command{
 	},
 	Run: func(args []string, ctx *cli.CommandCtx) {
 		input := ctx.IO.String("input")
-		ctx.IO.Write(strings.ToLower(input))
+		ctx.IO.Writeln(strings.ToLower(input))
 	},
 }

@@ -30,14 +30,14 @@ var IsUUIDCmd = &cli.Command{
 
 		if err := uuid.Validate(input); err != nil {
 			if output {
-				ctx.IO.Write("false")
+				ctx.IO.Writeln("false")
 			}
 
 			os.Exit(1)
 		}
 
 		if output {
-			ctx.IO.Write("true")
+			ctx.IO.Writeln("true")
 		}
 	},
 }

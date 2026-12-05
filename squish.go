@@ -24,6 +24,6 @@ var SquishCmd = &cli.Command{
 		output := strings.TrimSpace(input)
 		output = squishRe.ReplaceAllString(output, " ")
 
-		ctx.IO.Write(output)
+		ctx.IO.Writeln(output)
 	},
 }

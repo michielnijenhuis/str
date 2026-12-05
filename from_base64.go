@@ -24,7 +24,7 @@ var FromBase64Cmd = &cli.Command{
 			return err
 		}
 
-		ctx.IO.Write(string(decoded))
+		ctx.IO.Writeln(string(decoded))
 		return nil
 	},
 }

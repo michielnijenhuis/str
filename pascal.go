@@ -17,6 +17,6 @@ var PascalCmd = &cli.Command{
 	Run: func(args []string, ctx *cli.CommandCtx) {
 		input := ctx.IO.String("input")
 		output := ToPascalCase(input)
-		ctx.IO.Write(output)
+		ctx.IO.Writeln(output)
 	},
 }

@@ -16,6 +16,6 @@ var LenCmd = &cli.Command{
 	},
 	Run: func(args []string, ctx *cli.CommandCtx) {
 		input := ctx.IO.String("input")
-		ctx.IO.Writef("%d", len(input))
+		ctx.IO.Writef("%d\n", len(input))
 	},
 }

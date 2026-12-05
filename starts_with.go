@@ -37,9 +37,9 @@ var StartsWithCmd = &cli.Command{
 
 		if ctx.IO.Bool("output") {
 			if result {
-				ctx.IO.Write("true")
+				ctx.IO.Writeln("true")
 			} else {
-				ctx.IO.Write("false")
+				ctx.IO.Writeln("false")
 			}
 		}
 

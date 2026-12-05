@@ -44,7 +44,7 @@ var SliceCmd = &cli.Command{
 		}
 
 		if start > len(input) {
-			ctx.IO.Write("")
+			ctx.IO.Writeln("")
 			return nil
 		}
 
@@ -62,7 +62,7 @@ var SliceCmd = &cli.Command{
 
 		slice := input[start:end]
 
-		ctx.IO.Write(slice)
+		ctx.IO.Writeln(slice)
 
 		return nil
 	},
