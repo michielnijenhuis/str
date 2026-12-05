@@ -1,0 +1,43 @@
+package main
+
+import (
+	"net/url"
+	"os"
+
+	"github.com/michielnijenhuis/cli"
+)
+
+var IsUrlCmd = &cli.Command{
+	Name:        "is-url",
+	Description: "Check if the input string is a valid URL",
+	Flags: []cli.Flag{
+		&cli.BoolFlag{
+			Name:        "output",
+			Shortcuts:   []string{"o"},
+			Description: "Output the result of the URL check as `true` or `false`",
+		},
+	},
+	Arguments: []cli.Arg{
+		&cli.StringArg{
+			Name:        "input",
+			Description: "Input string to check for URL validity",
+			Required:    true,
+		},
+	},
+	Run: func(args []string, ctx *cli.CommandCtx) {
+		input := ctx.IO.String("input")
+		output := ctx.IO.Bool("output")
+
+		if _, err := url.ParseRequestURI(input); err != nil {
+			if output {
+				ctx.IO.Writeln("false")
+			}
+
+			os.Exit(1)
+		}
+
+		if output {
+			ctx.IO.Writeln("true")
+		}
+	},
+}

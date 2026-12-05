@@ -9,6 +9,6 @@ var UUIDCmd = &cli.Command{
 	Name:        "uuid",
 	Description: "Generate a new UUID",
 	Run: func(args []string, ctx *cli.CommandCtx) {
-		ctx.IO.Write(uuid.NewString())
+		ctx.IO.Writeln(uuid.NewString())
 	},
 }

@@ -53,6 +53,6 @@ var TrimCmd = &cli.Command{
 			result = strings.Trim(result, chars)
 		}
 
-		ctx.IO.Write(result)
+		ctx.IO.Writeln(result)
 	},
 }

@@ -19,6 +19,6 @@ var UpperCmd = &cli.Command{
 	},
 	Run: func(args []string, ctx *cli.CommandCtx) {
 		input := ctx.IO.String("input")
-		ctx.IO.Write(strings.ToUpper(input))
+		ctx.IO.Writeln(strings.ToUpper(input))
 	},
 }

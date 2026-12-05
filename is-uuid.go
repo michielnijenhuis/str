@@ -7,7 +7,7 @@ import (
 	"github.com/michielnijenhuis/cli"
 )
 
-var IsUUIDCmd = &cli.Command{
+var IsUuidCmd = &cli.Command{
 	Name:        "is-uuid",
 	Description: "Check if the input string is a valid UUID",
 	Flags: []cli.Flag{

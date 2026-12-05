@@ -6,7 +6,7 @@ import (
 	"github.com/michielnijenhuis/cli"
 )
 
-var Version = "1.0.1"
+var Version = "1.1.0"
 
 var RootCmd = &cli.Command{
 	Name:        "str",
@@ -17,14 +17,21 @@ var RootCmd = &cli.Command{
 
 func init() {
 	subCommands := []*cli.Command{
+		AfterCmd,
 		BcryptCmd,
+		BeforeCmd,
+		BetweenCmd,
 		CamelCmd,
 		CapitalizeCmd,
 		CharAtCmd,
 		ContainsCmd,
 		EndsWithCmd,
 		FromBase64Cmd,
-		IsUUIDCmd,
+		IsAsciiCmd,
+		IsJsonCmd,
+		IsUlidCmd,
+		IsUrlCmd,
+		IsUuidCmd,
 		JoinCmd,
 		JsonDecodeCmd,
 		KebabCmd,
@@ -48,6 +55,7 @@ func init() {
 		TrimCmd,
 		TruncateCmd,
 		UUIDCmd,
+		UlidCmd,
 		UpperCmd,
 		WordCountCmd,
 	}

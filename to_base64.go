@@ -20,6 +20,6 @@ var ToBase64Cmd = &cli.Command{
 		input := ctx.IO.String("input")
 
 		encoded := base64.StdEncoding.EncodeToString([]byte(input))
-		ctx.IO.Write(encoded)
+		ctx.IO.Writeln(encoded)
 	},
 }

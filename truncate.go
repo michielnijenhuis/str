@@ -30,6 +30,6 @@ var TruncateCmd = &cli.Command{
 			input = input[:length-ellipsisLen] + ellipsis
 		}
 
-		ctx.IO.Write(input)
+		ctx.IO.Writeln(input)
 	},
 }
