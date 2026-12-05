@@ -6,7 +6,7 @@ import (
 	"github.com/michielnijenhuis/cli"
 )
 
-var Version = "1.0.0"
+var Version = "1.0.1"
 
 var RootCmd = &cli.Command{
 	Name:        "str",

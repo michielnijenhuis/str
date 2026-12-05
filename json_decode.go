@@ -37,11 +37,11 @@ var JsonDecodeCmd = &cli.Command{
 		}
 
 		f := colorjson.NewFormatter()
-		f.BoolColor = color.New(color.FgBlue)
+		f.BoolColor = color.RGB(86, 156, 214)
 		f.StringColor = color.RGB(206, 145, 120)
-		f.NumberColor = color.RGB(148, 212, 154)
+		f.NumberColor = color.RGB(181, 206, 168)
 		f.KeyColor = color.RGB(156, 220, 254)
-		f.NullColor = color.New(color.FgBlue)
+		f.NullColor = color.RGB(86, 156, 214)
 
 		indent := ctx.IO.Int("indent")
 		f.Indent = indent
