@@ -6,7 +6,7 @@ import (
 	"github.com/michielnijenhuis/cli"
 )
 
-var Version = "1.1.0"
+var Version = "2.0.0"
 
 var RootCmd = &cli.Command{
 	Name:        "str",
@@ -33,7 +33,6 @@ func init() {
 		IsUrlCmd,
 		IsUuidCmd,
 		JoinCmd,
-		JsonDecodeCmd,
 		KebabCmd,
 		LenCmd,
 		LowerCmd,
